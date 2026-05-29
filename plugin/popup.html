@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      width: 300px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #1e1e2e;
+      color: #cdd6f4;
+    }
+    h3 {
+      text-align: center;
+      margin-bottom: 16px;
+      color: #89b4fa;
+    }
+    .status {
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-size: 13px;
+      text-align: center;
+    }
+    .status.online {
+      background: #313244;
+      color: #a6e3a1;
+    }
+    .status.offline {
+      background: #313244;
+      color: #f38ba8;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #89b4fa;
+      color: #1e1e2e;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    button:hover {
+      background: #b4befe;
+    }
+    .info {
+      font-size: 11px;
+      color: #6c7086;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .info strong {
+      color: #89b4fa;
+    }
+  </style>
+</head>
+<body>
+  <h3>🇰🇷 B站韩语字幕助手</h3>
+  <div id="status" class="status">检测中...</div>
+  <button id="checkBtn">🔄 检查API状态</button>
+  <div class="info">
+    <strong>📖 使用说明</strong><br>
+    1. 确保API服务已启动<br>
+    2. 打开B站韩语视频<br>
+    3. 开启CC字幕<br>
+    4. 点击字幕下方按钮查看拆解
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

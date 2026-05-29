@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "B站韩语字幕助手",
+  "version": "1.0.0",
+  "description": "将B站韩语字幕拆分为最小学习单元",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.bilibili.com/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.bilibili.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
